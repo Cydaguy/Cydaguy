@@ -24,5 +24,5 @@ FRC Team: 5199 RDOS
 
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+  <img src="./footer.svg?v=1" width="100%" alt="Animated footer"/>
 </p>
