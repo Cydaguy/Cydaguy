@@ -1,0 +1,88 @@
+
+<svg width="100%" height="180" viewBox="0 0 900 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090B20"/>
+      <stop offset="0.5" stop-color="#171044"/>
+      <stop offset="1" stop-color="#071C35"/>
+    </linearGradient>
+
+    <linearGradient id="neon" x1="200" y1="50" x2="700" y2="130" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00E5FF"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#FF65C3"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="180" rx="14" fill="url(#bg)"/>
+
+  <!-- Grid -->
+  <g stroke="#6475FF" stroke-opacity=".15">
+    <path d="M0 40H900 M0 80H900 M0 120H900 M0 160H900"/>
+    <path d="M60 0V180 M120 0V180 M180 0V180 M240 0V180 M300 0V180 M360 0V180 M420 0V180 M480 0V180 M540 0V180 M600 0V180 M660 0V180 M720 0V180 M780 0V180 M840 0V180"/>
+  </g>
+
+  <!-- Floating particles -->
+  <g fill="#00E5FF">
+    <circle cx="100" cy="40" r="2">
+      <animate attributeName="cy" values="40;140;40" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="790" cy="130" r="2">
+      <animate attributeName="cy" values="130;30;130" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;.2;1" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="680" cy="45" r="1.5">
+      <animate attributeName="cy" values="45;145;45" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="220" cy="135" r="1.5">
+      <animate attributeName="cy" values="135;35;135" dur="9s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Orbital decoration -->
+  <g transform="translate(450 85)" stroke="#8B5CF6" stroke-opacity=".35" fill="none">
+    <ellipse rx="270" ry="48">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="35s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse rx="310" ry="65" transform="rotate(15)"/>
+  </g>
+
+  <!-- Footer text -->
+  <text x="450" y="83" text-anchor="middle"
+        font-family="Verdana, sans-serif" font-size="27"
+        font-weight="bold" fill="url(#neon)" filter="url(#glow)">
+    THANKS FOR VISITING
+    <animate attributeName="opacity" values=".7;1;.7" dur="3s" repeatCount="indefinite"/>
+  </text>
+
+  <text x="450" y="111" text-anchor="middle"
+        font-family="monospace" font-size="11"
+        letter-spacing="3" fill="#A5B4FC">
+    KEEP BUILDING • KEEP EXPLORING
+  </text>
+
+  <!-- Animated accent -->
+  <rect x="365" y="128" width="170" height="2" rx="1" fill="#312E81"/>
+  <rect x="365" y="128" width="35" height="2" rx="1" fill="#00E5FF">
+    <animate attributeName="x" values="365;500;365" dur="3s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Bottom wave -->
+  <path d="M0 145 Q225 165 450 145 T900 145 V180 H0 Z" fill="#171044" fill-opacity=".5"/>
+  <path d="M0 145 Q225 165 450 145 T900 145" stroke="url(#neon)" stroke-opacity=".7" stroke-width="1.5"/>
+
+  <!-- Bottom border glow -->
+  <path d="M0 178 H900" stroke="#00E5FF" stroke-opacity=".4">
+    <animate attributeName="stroke-opacity" values=".15;.7;.15" dur="4s" repeatCount="indefinite"/>
+  </path>
+</svg>
