@@ -21,7 +21,7 @@ FRC Team: 5199 RDOS
   
 ---  
   
-![Snake animation](https://github.com/Cydaguy/thepiyushmalhotra/blob/output/github-contribution-grid-snake.svg)
+![Snake animation](https://raw.githubusercontent.com/Cydaguy/Cydaguy/output/github-contribution-grid-snake.svg)
 
 <p align="center">
   <img src="./footer.svg?v=1" width="100%" alt="Animated footer"/>
